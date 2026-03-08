@@ -1,0 +1,10 @@
+/* StockAlerts.css */
+.fade-in { animation: fadeIn 0.3s ease-in; }
+.table-container { overflow-x: auto; margin-top: 1rem; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 0.75rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+.badge-danger { background-color: #ef4444; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; }
+.badge-success { background-color: #10b981; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; }
+.action-buttons { display: flex; gap: 0.5rem; }
+.action-btn { padding: 0.25rem 0.5rem; border-radius: 4px; border: none; cursor: pointer; }
+.action-btn.reorder { background-color: #3b82f6; color: white; }

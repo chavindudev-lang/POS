@@ -1,0 +1,15 @@
+/* EmployeeList.css */
+.fade-in { animation: fadeIn 0.3s ease-in; }
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.filters-section { display: flex; gap: 1rem; margin-bottom: 1rem; }
+.search-box { display: flex; align-items: center; gap: 0.5rem; }
+.search-box input { padding: 0.5rem; border-radius: 4px; border: 1px solid #cbd5e1; width: 250px; }
+.table-container { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 0.75rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+.action-buttons { display: flex; gap: 0.5rem; }
+.action-btn { padding: 0.25rem 0.5rem; border: none; border-radius: 4px; cursor: pointer; }
+.action-btn.edit { background-color: #3b82f6; color: white; }
+.action-btn.delete { background-color: #ef4444; color: white; }
+.badge-success { background-color: #10b981; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; }
+.badge-danger { background-color: #ef4444; color: white; padding: 0.25rem 0.5rem; border-radius: 4px; }

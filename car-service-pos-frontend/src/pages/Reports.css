@@ -1,0 +1,11 @@
+/* Reports.css */
+.fade-in { animation: fadeIn 0.3s ease-in; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.stat-card { background: #f1f5f9; border-radius: 8px; display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem; }
+.stat-icon { font-size: 1.5rem; border-radius: 50%; padding: 0.5rem; color: white; }
+.stat-icon.primary { background-color: #3b82f6; }
+.stat-icon.success { background-color: #10b981; }
+.stat-icon.danger { background-color: #ef4444; }
+.stat-icon.info { background-color: #0ea5e9; }
+.stat-value { font-weight: bold; font-size: 1.1rem; }
+.stat-title { font-size: 0.85rem; color: #64748b; }

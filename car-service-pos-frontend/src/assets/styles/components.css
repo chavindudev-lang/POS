@@ -1,0 +1,10 @@
+/* src/assets/styles/components.css */
+button {
+  cursor: pointer;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
